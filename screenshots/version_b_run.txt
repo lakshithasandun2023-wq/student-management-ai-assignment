@@ -1,0 +1,75 @@
+07:54:06 [INFO] No existing data file found. Starting fresh.
+
+--- Student Management System (AI-Assisted) ---
+1. Add Student
+2. View All Students
+3. Update Student
+4. Delete Student
+5. Search Student
+6. Average Marks
+7. Exit
+Enter choice: ID: Name: Age: Course: Marks: 07:54:06 [INFO] Added student A001
+Student added successfully.
+
+--- Student Management System (AI-Assisted) ---
+1. Add Student
+2. View All Students
+3. Update Student
+4. Delete Student
+5. Search Student
+6. Average Marks
+7. Exit
+Enter choice: ID: Name: Age: Course: Marks: 07:54:06 [INFO] Added student A002
+Student added successfully.
+
+--- Student Management System (AI-Assisted) ---
+1. Add Student
+2. View All Students
+3. Update Student
+4. Delete Student
+5. Search Student
+6. Average Marks
+7. Exit
+Enter choice: ID: Name: Age: Course: Marks: 07:54:06 [WARNING] Student ID 'A001' already exists.
+Error: Student ID 'A001' already exists.
+
+--- Student Management System (AI-Assisted) ---
+1. Add Student
+2. View All Students
+3. Update Student
+4. Delete Student
+5. Search Student
+6. Average Marks
+7. Exit
+Enter choice: A001     | Saman Perera         | 21  | Software Engineering |  78.00
+A002     | Nadeesha Silva       | 22  | Data Science    |  88.00
+
+--- Student Management System (AI-Assisted) ---
+1. Add Student
+2. View All Students
+3. Update Student
+4. Delete Student
+5. Search Student
+6. Average Marks
+7. Exit
+Enter choice: ID to search: A001     | Saman Perera         | 21  | Software Engineering |  78.00
+
+--- Student Management System (AI-Assisted) ---
+1. Add Student
+2. View All Students
+3. Update Student
+4. Delete Student
+5. Search Student
+6. Average Marks
+7. Exit
+Enter choice: Average marks: 83.00
+
+--- Student Management System (AI-Assisted) ---
+1. Add Student
+2. View All Students
+3. Update Student
+4. Delete Student
+5. Search Student
+6. Average Marks
+7. Exit
+Enter choice: Goodbye.
