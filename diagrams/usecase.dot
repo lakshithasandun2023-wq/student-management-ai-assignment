@@ -1,0 +1,33 @@
+digraph UseCase {
+  rankdir=LR;
+  bgcolor="white";
+  node [fontname="Helvetica"];
+  actor [shape=none, label="Administrator\n(User)", image="", fontsize=12];
+  subgraph cluster_system {
+    label="Student Management System";
+    fontname="Helvetica-Bold";
+    fontsize=14;
+    style=rounded;
+    color="#444444";
+    uc1 [shape=ellipse, label="Add Student", style=filled, fillcolor="#dbe9ff"];
+    uc2 [shape=ellipse, label="View All Students", style=filled, fillcolor="#dbe9ff"];
+    uc3 [shape=ellipse, label="Update Student", style=filled, fillcolor="#dbe9ff"];
+    uc4 [shape=ellipse, label="Delete Student", style=filled, fillcolor="#dbe9ff"];
+    uc5 [shape=ellipse, label="Search Student", style=filled, fillcolor="#dbe9ff"];
+    uc6 [shape=ellipse, label="Calculate Average Marks", style=filled, fillcolor="#dbe9ff"];
+    uc7 [shape=ellipse, label="Validate Student Data", style=filled, fillcolor="#ffe9c6"];
+    uc8 [shape=ellipse, label="Persist Data to File", style=filled, fillcolor="#ffe9c6"];
+  }
+  actorshape [shape=plaintext, label="", width=0, height=0];
+  actor -> uc1;
+  actor -> uc2;
+  actor -> uc3;
+  actor -> uc4;
+  actor -> uc5;
+  actor -> uc6;
+  uc1 -> uc7 [style=dashed, label="<<include>>", fontsize=9];
+  uc3 -> uc7 [style=dashed, label="<<include>>", fontsize=9];
+  uc1 -> uc8 [style=dashed, label="<<include>>", fontsize=9];
+  uc3 -> uc8 [style=dashed, label="<<include>>", fontsize=9];
+  uc4 -> uc8 [style=dashed, label="<<include>>", fontsize=9];
+}

@@ -1,0 +1,20 @@
+digraph ClassDiagram {
+  rankdir=TB;
+  bgcolor="white";
+  node [shape=record, fontname="Helvetica", fontsize=10];
+
+  Student [label="{Student|+ student_id : str\l+ name : str\l+ age : int\l+ course : str\l+ marks : float\l|+ to_dict() : dict\l+ __str__() : str\l}"];
+
+  StudentManager [label="{StudentManager|+ students : dict~str,Student~\l+ data_file : Path\l|+ add_student()\l+ view_all()\l+ search_student()\l+ update_student()\l+ delete_student()\l+ average_marks()\l- _load_data()\l- _save_data()\l}"];
+
+  StudentError [label="{«exception»\nStudentError|}"];
+  DuplicateStudentError [label="{«exception»\nDuplicateStudentError|}"];
+  StudentNotFoundError [label="{«exception»\nStudentNotFoundError|}"];
+  InvalidStudentDataError [label="{«exception»\nInvalidStudentDataError|}"];
+
+  StudentManager -> Student [arrowhead=diamond, label="  manages 1..*", fontsize=9];
+  StudentManager -> StudentError [arrowhead=vee, style=dashed, label="  raises", fontsize=9];
+  StudentError -> DuplicateStudentError [dir=back, arrowhead=empty];
+  StudentError -> StudentNotFoundError [dir=back, arrowhead=empty];
+  StudentError -> InvalidStudentDataError [dir=back, arrowhead=empty];
+}

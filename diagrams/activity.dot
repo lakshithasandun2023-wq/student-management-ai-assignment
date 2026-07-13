@@ -1,0 +1,39 @@
+digraph Activity {
+  rankdir=TB;
+  bgcolor="white";
+  node [fontname="Helvetica", fontsize=10];
+
+  start [shape=circle, style=filled, fillcolor=black, width=0.2, label=""];
+  menu [shape=box, style=rounded, label="Display Menu"];
+  choice [shape=diamond, style=filled, fillcolor="#fff2cc", label="User\nSelects Option"];
+
+  addS [shape=box, style=rounded, label="Add Student"];
+  viewS [shape=box, style=rounded, label="View Students"];
+  updS [shape=box, style=rounded, label="Update Student"];
+  delS [shape=box, style=rounded, label="Delete Student"];
+
+  validate [shape=diamond, style=filled, fillcolor="#fff2cc", label="Data\nValid?"];
+  err [shape=box, style="rounded,filled", fillcolor="#f8d7da", label="Show Error Message"];
+  persist [shape=box, style=rounded, label="Persist to JSON File"];
+  confirm [shape=box, style=rounded, label="Show Confirmation"];
+  loopBack [shape=box, style=rounded, label="Return to Menu"];
+  ending [shape=doublecircle, style=filled, fillcolor=black, width=0.25, label=""];
+
+  start -> menu -> choice;
+  choice -> addS [label="Add"];
+  choice -> viewS [label="View"];
+  choice -> updS [label="Update"];
+  choice -> delS [label="Delete"];
+  choice -> ending [label="Exit"];
+
+  addS -> validate;
+  updS -> validate;
+  delS -> persist;
+  viewS -> loopBack;
+
+  validate -> err [label="No"];
+  validate -> persist [label="Yes"];
+  err -> loopBack;
+  persist -> confirm -> loopBack;
+  loopBack -> menu;
+}
